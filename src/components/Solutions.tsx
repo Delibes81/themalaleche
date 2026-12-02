@@ -7,7 +7,7 @@ const solutions = [
   {
     icon: Zap,
     title: 'Una idea fuerte',
-    description: 'No veinte tibias. Estrategia y mensajes antes de abrir la computadora, para que tu web diga algo y venda.',
+    description: 'Estrategia y mensajes antes de abrir la computadora, para que tu web diga algo y venda.',
   },
   {
     icon: Code2,
@@ -90,7 +90,7 @@ export default function Solutions() {
         >
           <div className="inline-block border border-gray-300 px-6 py-3">
             <p className="text-gray-600 text-sm font-light tracking-wider">
-              <span className="text-gray-900 font-medium">INGREDIENTES:</span> Next.js · TypeScript · React · Supabase · Tailwind CSS · Vite · 0% plantilla
+              <span className="text-gray-900 font-medium">INGREDIENTES:</span> Diseño a medida · Hecho para celular · Carga rápida · Listo para Google · Pagos en línea · 0% plantilla
             </p>
           </div>
         </motion.div>

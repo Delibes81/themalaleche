@@ -92,7 +92,7 @@ export default function Navbar() {
               animate={{ opacity: 1, x: 0 }}
               transition={{ duration: 0.5 }}
             >
-              <Image src="/logo.png" alt="The Mala Leche Logo" width={64} height={64} className="w-10 h-10 md:w-16 md:h-16 object-contain" priority />
+              <Image src="/isotipo-puno.png" alt="The Mala Leche" width={48} height={64} className="w-10 h-10 md:w-16 md:h-16 object-contain" priority />
               <span className={`font-bold text-lg md:text-xl tracking-wider uppercase transition-colors duration-300 ${isOpen ? 'text-gray-900' : 'text-gray-900'}`}>
                 The Mala Leche
               </span>

@@ -9,7 +9,7 @@ export default function Footer() {
         <div className="grid md:grid-cols-3 gap-12 mb-12">
           <div>
             <div className="flex items-center gap-3 mb-4">
-              <Image src="/logo.png" alt="The Mala Leche Logo" width={48} height={48} className="w-12 h-12 object-contain" />
+              <Image src="/isotipo-puno.png" alt="The Mala Leche" width={36} height={48} className="w-12 h-12 object-contain" />
               <span className="text-gray-900 font-bold text-lg tracking-wider uppercase">
                 The Mala Leche
               </span>

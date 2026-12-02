@@ -4,7 +4,7 @@ import MagneticButton from './MagneticButton';
 
 export default function Hero() {
   return (
-    <section id="inicio" className="relative min-h-screen flex items-center justify-center px-6 pt-20">
+    <section id="inicio" className="relative min-h-screen flex items-center justify-center px-6 pt-20 md:pb-32">
       <div className="max-w-6xl mx-auto text-center">
         <motion.div
           initial={{ opacity: 0, y: 30 }}

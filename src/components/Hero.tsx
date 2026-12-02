@@ -19,7 +19,7 @@ export default function Hero() {
             className="inline-block"
           >
             <span className="inline-block font-label text-gray-600 text-[10px] sm:text-xs md:text-sm border border-gray-300 px-3 py-2 md:px-4 rounded-full max-w-[90vw] break-words">
-              Sin pasteurizar · Diseño y desarrollo web en CDMX
+              Sin pasteurizar · Diseño y desarrollo web
             </span>
           </motion.div>
 

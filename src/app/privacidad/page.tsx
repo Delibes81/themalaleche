@@ -5,7 +5,6 @@ import { ArrowLeft } from 'lucide-react';
 import Link from 'next/link';
 import Navbar from '../../components/Navbar';
 import Footer from '../../components/Footer';
-import WhatsAppButton from '../../components/WhatsAppButton';
 export default function Privacy() {
     return (
         <motion.div
@@ -77,7 +76,6 @@ export default function Privacy() {
             </main>
 
             <Footer />
-            <WhatsAppButton />
         </motion.div>
     );
 }

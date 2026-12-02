@@ -88,34 +88,34 @@ export default function Contact() {
           className="space-y-12"
         >
           <div>
-            <span className="text-gray-500 text-xs tracking-[0.3em] uppercase font-light block mb-4">
-              04 // La Neta
+            <span className="font-label text-gray-500 text-xs block mb-4">
+              Nº 04 — Caduca
             </span>
-            <h2 className="text-5xl md:text-7xl font-bold text-gray-900 leading-tight tracking-tight">
-              ¿Tienes <br />
+            <h2 className="font-display text-5xl md:text-7xl text-gray-900">
+              ¿Tu web <br />
               <span className="text-transparent bg-clip-text bg-gradient-to-r from-gray-900 to-gray-500">
-                el valor?
+                sabe a cartón?
               </span>
             </h2>
           </div>
 
           <div className="space-y-8">
-            <p className="text-gray-600 text-lg font-light leading-relaxed max-w-md">
-              <strong className="text-gray-900 font-bold">The Mala Leche.</strong> No somos para todos.
-              Si quieres que te endulcen el oído, ve a otra agencia.
-              Si quieres facturar y dejar de perder el tiempo, llena el formulario.
+            <p className="font-quote text-gray-600 text-xl leading-relaxed max-w-md">
+              <strong className="text-gray-900 font-normal">Pide tu Prueba de caducidad.</strong> 20 minutos, gratis,
+              sin compromiso: revisamos tu web (o tu idea) y te decimos qué la hace saber a cartón.
+              Llena el formulario o escribe “Mala Leche” por DM en Instagram.
             </p>
 
             <div className="grid grid-cols-1 md:grid-cols-2 gap-8 pt-8 border-t border-gray-200">
               <div>
-                <h4 className="text-xs uppercase tracking-widest text-gray-400 mb-2">Línea Roja</h4>
+                <h4 className="font-label text-xs text-gray-400 mb-2">Escríbenos</h4>
                 <p className="text-gray-900 font-medium break-words">hola@themalaleche.com</p>
-                <p className="text-gray-900 font-medium">+52 (56) 3874 4708</p>
+                <a href="https://www.instagram.com/themalaleche/" target="_blank" rel="noopener noreferrer" className="text-gray-900 font-medium hover:underline underline-offset-4">Instagram · @themalaleche</a>
               </div>
               <div>
-                <h4 className="text-xs uppercase tracking-widest text-gray-400 mb-2">Base</h4>
-                <p className="text-gray-900 font-medium">CDMX, MX</p>
-                <p className="text-gray-500 text-sm">Operaciones Globales</p>
+                <h4 className="font-label text-xs text-gray-400 mb-2">Base</h4>
+                <p className="text-gray-900 font-medium">CDMX, México</p>
+                <p className="text-gray-500 text-sm">Proyectos en todo México</p>
               </div>
             </div>
           </div>
@@ -131,14 +131,14 @@ export default function Contact() {
           <form onSubmit={handleSubmit} className="space-y-12">
             <div className="space-y-12">
               <InputField
-                label="Nombre / Organización *"
+                label="Nombre y marca *"
                 name="name"
                 value={formData.name}
                 onChange={handleChange}
                 error={errors.name}
               />
               <InputField
-                label="Correo Electrónico *"
+                label="Correo *"
                 name="email"
                 type="email"
                 value={formData.email}
@@ -146,7 +146,7 @@ export default function Contact() {
                 error={errors.email}
               />
               <InputField
-                label="Tipo de Proyecto"
+                label="Qué necesitas (landing, sitio, tienda, MVP)"
                 name="project"
                 value={formData.project}
                 onChange={handleChange}
@@ -154,7 +154,7 @@ export default function Contact() {
 
               <div className="relative group">
                 <label className={`absolute left-0 transition-all duration-300 ${(formData.message || errors.message) ? '-top-6 text-xs ' + (errors.message ? 'text-red-500' : 'text-gray-900') : 'top-0 text-lg ' + (errors.message ? 'text-red-400' : 'text-gray-500') + ' font-light'}`}>
-                  Detalles de la Misión *
+                  Presupuesto y para cuándo *
                 </label>
                 <textarea
                   name="message"
@@ -174,7 +174,7 @@ export default function Contact() {
                 type="submit"
                 className="group relative inline-flex items-center gap-4 px-8 py-4 bg-gray-900 text-white overflow-hidden transition-all hover:pr-10"
               >
-                <span className="relative z-10 font-medium tracking-widest text-sm uppercase">Iniciar Detonación</span>
+                <span className="relative z-10 font-medium tracking-widest text-sm uppercase">Pedir mi Prueba de caducidad</span>
                 <ArrowUpRight className="w-4 h-4 relative z-10 transition-transform duration-300 group-hover:-translate-y-1 group-hover:translate-x-1" />
                 <div className="absolute inset-0 bg-gray-700 transform scale-x-0 origin-left group-hover:scale-x-100 transition-transform duration-500 ease-out" />
               </button>

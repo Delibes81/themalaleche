@@ -35,7 +35,12 @@ export default function Navbar() {
     }
   }, [isOpen]);
 
-  const navItems = ['Inicio', 'Servicios', 'Portafolio', 'Contacto'];
+  const navItems = [
+    { label: 'Inicio', href: '/' },
+    { label: 'Qué hacemos', href: '/#servicios' },
+    { label: 'Lotes', href: '/#portafolio' },
+    { label: 'Contacto', href: '/#contacto' },
+  ];
 
   const menuVariants: Variants = {
     closed: {
@@ -98,26 +103,26 @@ export default function Navbar() {
           <div className="hidden md:flex items-center gap-8">
             {navItems.map((item, index) => (
               <motion.div
-                key={item}
+                key={item.label}
                 initial={{ opacity: 0, y: -10 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.5, delay: index * 0.1 }}
                 className="relative group"
               >
-                {item === 'Inicio' ? (
+                {item.href === '/' ? (
                   <Link
                     href="/"
                     onClick={handleHomeClick}
                     className="text-gray-600 hover:text-gray-900 transition-colors text-sm tracking-wide uppercase font-light"
                   >
-                    {item}
+                    {item.label}
                   </Link>
                 ) : (
                   <Link
-                    href={`/#${item.toLowerCase()}`}
+                    href={item.href}
                     className="text-gray-600 hover:text-gray-900 transition-colors text-sm tracking-wide uppercase font-light"
                   >
-                    {item}
+                    {item.label}
                   </Link>
                 )}
                 <span className="absolute -bottom-1 left-0 w-0 h-px bg-gray-900 transition-all duration-300 group-hover:w-full" />
@@ -170,23 +175,23 @@ export default function Navbar() {
           >
             <div className="space-y-8 mt-20">
               {navItems.map((item, i) => (
-                <div key={item} className="overflow-hidden">
-                  {item === 'Inicio' ? (
+                <div key={item.label} className="overflow-hidden">
+                  {item.href === '/' ? (
                     <Link
                       href="/"
                       className="block text-4xl font-bold text-gray-900 tracking-tight hover:text-gray-600 transition-colors"
                       onClick={handleHomeClick}
                     >
-                      {item}
+                      {item.label}
                     </Link>
                   ) : (
                     <motion.div custom={i} variants={linkVariants}>
                       <Link
-                        href={`/#${item.toLowerCase()}`}
+                        href={item.href}
                         className="block text-4xl font-bold text-gray-900 tracking-tight hover:text-gray-600 transition-colors"
                         onClick={() => setIsOpen(false)}
                       >
-                        {item}
+                        {item.label}
                       </Link>
                     </motion.div>
                   )}
@@ -203,7 +208,7 @@ export default function Navbar() {
               <p className="text-gray-500 text-sm uppercase tracking-widest mb-4">Contacto</p>
               <a href="mailto:hola@themalaleche.com" className="text-xl text-gray-900 block mb-2">hola@themalaleche.com</a>
               <div className="flex gap-4 mt-8">
-                <a href="#" className="w-10 h-10 border border-gray-200 flex items-center justify-center rounded-full text-gray-600 hover:bg-gray-900 hover:text-white transition-colors">IG</a>
+                <a href="https://www.instagram.com/themalaleche/" target="_blank" rel="noopener noreferrer" aria-label="Instagram @themalaleche" className="w-10 h-10 border border-gray-200 flex items-center justify-center rounded-full text-gray-600 hover:bg-gray-900 hover:text-white transition-colors">IG</a>
                 <a href="#" className="w-10 h-10 border border-gray-200 flex items-center justify-center rounded-full text-gray-600 hover:bg-gray-900 hover:text-white transition-colors">LI</a>
               </div>
             </motion.div>

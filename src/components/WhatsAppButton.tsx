@@ -15,8 +15,9 @@ const WhatsAppIcon = () => (
     </svg>
 );
 
-// Using the phone number found in Contact.tsx: +52 (56) 3874 4708
-const PHONE_NUMBER = '525638744708';
+// Botón retirado del sitio hasta tener número nuevo.
+// Para reactivarlo: pon el número (formato 52XXXXXXXXXX) y vuelve a montar <WhatsAppButton /> en las páginas.
+const PHONE_NUMBER = '';
 const WHATSAPP_URL = `https://wa.me/${PHONE_NUMBER}`;
 
 export default function WhatsAppButton() {

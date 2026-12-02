@@ -8,7 +8,6 @@ import Solutions from '../components/Solutions';
 import Portfolio from '../components/Portfolio';
 import Contact from '../components/Contact';
 import Footer from '../components/Footer';
-import WhatsAppButton from '../components/WhatsAppButton';
 import Marquee from '../components/Marquee';
 
 export default function Home() {
@@ -29,7 +28,6 @@ export default function Home() {
                 <Marquee />
                 <Contact />
                 <Footer />
-                <WhatsAppButton />
             </div>
         </motion.div>
     );

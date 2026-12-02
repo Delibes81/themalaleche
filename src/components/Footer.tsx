@@ -14,23 +14,28 @@ export default function Footer() {
                 The Mala Leche
               </span>
             </div>
-            <p className="text-gray-600 text-sm font-light leading-relaxed">
-              Tómala bajo tu propio riesgo.
+            <p className="font-quote text-gray-600 text-lg leading-relaxed">
+              Lo crudo mancha.
             </p>
           </div>
 
           <div>
-            <h4 className="text-gray-900 font-semibold text-sm tracking-wider uppercase mb-4">
+            <h4 className="font-label text-gray-900 text-sm mb-4">
               Navegación
             </h4>
             <ul className="space-y-2">
-              {['Inicio', 'Servicios', 'Portafolio', 'Contacto'].map((item) => (
-                <li key={item}>
+              {[
+                { label: 'Inicio', href: '/#inicio' },
+                { label: 'Qué hacemos', href: '/#servicios' },
+                { label: 'Lotes', href: '/#portafolio' },
+                { label: 'Contacto', href: '/#contacto' },
+              ].map((item) => (
+                <li key={item.label}>
                   <a
-                    href={`#${item.toLowerCase()}`}
+                    href={item.href}
                     className="text-gray-600 hover:text-gray-900 transition-colors text-sm font-light"
                   >
-                    {item}
+                    {item.label}
                   </a>
                 </li>
               ))}
@@ -38,11 +43,11 @@ export default function Footer() {
           </div>
 
           <div>
-            <h4 className="text-gray-900 font-semibold text-sm tracking-wider uppercase mb-4">
+            <h4 className="font-label text-gray-900 text-sm mb-4">
               Síguenos
             </h4>
             <div className="flex gap-4">
-              <a href="#" aria-label="Ir a nuestro perfil de Instagram" className="w-10 h-10 flex items-center justify-center text-gray-500 hover:text-gray-900 hover:-translate-y-1 transition-all">
+              <a href="https://www.instagram.com/themalaleche/" target="_blank" rel="noopener noreferrer" aria-label="Ir a nuestro perfil de Instagram" className="w-10 h-10 flex items-center justify-center text-gray-500 hover:text-gray-900 hover:-translate-y-1 transition-all">
                 <Instagram className="w-5 h-5" />
               </a>
             </div>
@@ -52,7 +57,7 @@ export default function Footer() {
         <div className="pt-8 border-t border-gray-200">
           <div className="flex flex-col md:flex-row justify-between items-center gap-4">
             <p className="text-gray-500 text-xs font-light">
-              © 2025 The Mala Leche. Todos los derechos reservados. Hecho con mala leche.
+              © 2026 The Mala Leche. Hecho con mala leche, en CDMX.
             </p>
             <div className="flex items-center gap-4 text-xs text-gray-500">
               <Link href="/privacidad" className="hover:text-gray-900 transition-colors">Privacidad</Link>

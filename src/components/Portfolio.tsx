@@ -8,23 +8,23 @@ const projects = [
   {
     title: 'Nova Hestia',
     category: 'Inmobiliaria',
-    description: 'Proyecto inmobiliario exclusivo desarrollado con tecnología moderna para gestión de propiedades.',
+    description: 'Portal inmobiliario con búsqueda de propiedades, diseñado y programado de cero.',
     tech: ['React', 'TypeScript', 'Supabase', 'APIs'],
     link: 'https://www.novahestia.com/',
     image: '/nova-hestia-screenshot.png'
   },
   {
     title: 'MFTS',
-    category: 'Infraestructura TI',
-    description: 'Operaciones críticas que no se detiene. Soluciones de infraestructura TI, seguridad y redes diseñadas para el futuro.',
+    category: 'Soporte TI · Microsoft Partner',
+    description: 'Infraestructura, seguridad y redes explicadas sin tecnicismos.',
     tech: ['React', 'TypeScript', 'Vite', 'Netlify'],
     link: 'https://mftsv4.netlify.app/',
     image: '/MFTStmb.png'
   },
   {
     title: 'Pronamed',
-    category: 'Laboratorio',
-    description: 'Laboratorio dedicado a la fabricación de suplementos alimenticios y remedios herbolarios.',
+    category: 'Herbolaria y suplementos',
+    description: 'Sitio y catálogo para una marca de suplementos y remedios herbolarios, conectado a su ERP.',
     tech: ['React', 'Tailwind CSS', 'Fidelius ERP'],
     link: 'https://pronamedv21.netlify.app/',
     image: '/pnm min.png'
@@ -47,13 +47,13 @@ export default function Portfolio() {
         >
           <div className="inline-flex items-center gap-3 mb-6">
             <div className="w-8 h-px bg-gray-300" />
-            <span className="text-gray-600 text-xs tracking-[0.3em] uppercase font-light">
-              03 // Evidencia
+            <span className="font-label text-gray-600 text-xs">
+              Nº 03 — Lotes
             </span>
             <div className="w-8 h-px bg-gray-300" />
           </div>
-          <h2 className="text-3xl md:text-5xl font-bold text-gray-900">
-            Hechos, no palabras.
+          <h2 className="font-display text-3xl md:text-5xl text-gray-900">
+            Lotes que ya no saben a cartón.
           </h2>
         </motion.div>
 
@@ -82,13 +82,13 @@ export default function Portfolio() {
 
                 <div className="p-6">
                   <div className="flex items-center justify-between mb-4">
-                    <span className="text-xs text-gray-500 uppercase tracking-wider">
+                    <span className="font-label text-xs text-gray-500">
                       {project.category}
                     </span>
                     <ExternalLink className="w-4 h-4 text-gray-500 group-hover:text-gray-900 transition-colors" />
                   </div>
 
-                  <h3 className="text-xl font-bold text-gray-900 mb-3">
+                  <h3 className="font-display text-xl text-gray-900 mb-3">
                     {project.title}
                   </h3>
 
@@ -100,7 +100,7 @@ export default function Portfolio() {
                     {project.tech.map((tech) => (
                       <span
                         key={tech}
-                        className="text-xs border border-gray-300 px-2 py-1 text-gray-600"
+                        className="font-label text-[10px] border border-gray-300 px-2 py-1 text-gray-600"
                       >
                         {tech}
                       </span>
@@ -120,14 +120,14 @@ export default function Portfolio() {
           transition={{ duration: 0.8, delay: 0.6 }}
           className="text-center mt-16"
         >
-          <p className="text-gray-600 text-sm font-light mb-6">
-            Estos son solo algunos ejemplos. Cada proyecto es único.
+          <p className="font-quote text-gray-600 text-lg mb-6">
+            Cada lote es único. Ninguno sale de plantilla.
           </p>
           <a
             href="#contacto"
             className="inline-block border border-gray-900 px-8 py-3 text-gray-900 text-sm uppercase tracking-wider hover:bg-gray-900 hover:text-white transition-all duration-300"
           >
-            Ver más proyectos
+            Ver todos los lotes
           </a>
         </motion.div>
       </div>

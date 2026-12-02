@@ -6,18 +6,18 @@ import { Zap, Code2, Network } from 'lucide-react';
 const solutions = [
   {
     icon: Zap,
-    title: 'Vender o Morir',
-    description: 'Psicología agresiva. Si tu usuario no compra, tu web es un adorno costoso.',
+    title: 'Una idea fuerte',
+    description: 'No veinte tibias. Estrategia y mensajes antes de abrir la computadora, para que tu web diga algo y venda.',
   },
   {
     icon: Code2,
-    title: 'Tech Detox',
-    description: 'Cero grasa. Cero plugins inútiles. Velocidad ilegal en 50 estados.',
+    title: 'Sin conservadores',
+    description: 'Cero plantillas, cero plugins inútiles. Código propio que carga rápido.',
   },
   {
     icon: Network,
-    title: 'Gestión de Desastres',
-    description: '¿Tu sistema actual es un chiste? Construimos ecosistemas blindados para cuando las cosas se ponen serias.',
+    title: 'Lanzamos en semanas',
+    description: 'No en trimestres. Ves avances cada semana y sabes cuánto cuesta desde el primer día.',
   },
 ];
 
@@ -36,12 +36,12 @@ export default function Solutions() {
         >
           <div className="inline-flex items-center gap-3 mb-6">
             <div className="w-8 h-px bg-gray-300" />
-            <span className="text-gray-600 text-xs tracking-[0.3em] uppercase font-light">
-              02 // SIN PAUSTERIZAR
+            <span className="font-label text-gray-600 text-xs">
+              Nº 02 — Sin pasteurizar
             </span>
             <div className="w-8 h-px bg-gray-300" />
           </div>
-          <h2 className="text-3xl md:text-5xl font-bold text-gray-900">
+          <h2 className="font-display text-3xl md:text-5xl text-gray-900">
             Hecho con Mala Leche, obvio.
           </h2>
         </motion.div>
@@ -69,7 +69,7 @@ export default function Solutions() {
                     </div>
                   </div>
 
-                  <h3 className="text-xl md:text-2xl font-bold text-gray-900 mb-4 uppercase tracking-tight">
+                  <h3 className="font-display text-xl md:text-2xl text-gray-900 mb-4">
                     {solution.title}
                   </h3>
 
@@ -89,9 +89,9 @@ export default function Solutions() {
           className="mt-20 text-center"
         >
           <div className="inline-block border border-gray-300 px-6 py-3">
-            <h3 className="text-gray-600 text-sm font-light tracking-wider">
-              <span className="text-gray-900 font-medium">ARMAMENTO:</span> Next.js · TypeScript · React · Supabase · Tailwind CSS · Vite · lactosa
-            </h3>
+            <p className="text-gray-600 text-sm font-light tracking-wider">
+              <span className="text-gray-900 font-medium">INGREDIENTES:</span> Next.js · TypeScript · React · Supabase · Tailwind CSS · Vite · 0% plantilla
+            </p>
           </div>
         </motion.div>
       </div>

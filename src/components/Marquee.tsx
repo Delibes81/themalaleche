@@ -1,12 +1,12 @@
 import { motion } from 'framer-motion';
 
 const defaultWords = [
-    "CODIGO LIMPIO",
+    "SIN PLANTILLA",
     "CERO PLUGINS INÚTILES",
-    "VENDER O MORIR",
-    "REACT, NEXT.JS",
-    "CODIGO DE VERDAD",
-    "VELOCIDAD ILEGAL"
+    "LO CRUDO MANCHA",
+    "CÓDIGO A MEDIDA",
+    "PRIMERO PAPEL, LUEGO PÍXEL",
+    "LANZAMOS EN SEMANAS"
 ];
 
 export default function Marquee({ items = defaultWords }: { items?: string[] }) {

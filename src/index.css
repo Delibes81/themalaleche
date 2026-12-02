@@ -18,6 +18,27 @@
   }
 }
 
+/* Sistema tipográfico de la landing */
+@layer components {
+  /* Títulos h1, h2, h3: Inter Black, mayúsculas, tracking -4.5 %, interlínea 0.9 */
+  .font-display {
+    @apply font-sans font-black uppercase;
+    letter-spacing: -0.045em;
+    line-height: 0.9;
+  }
+
+  /* Etiquetas, categorías, chips y encabezados del pie: JetBrains Mono 500, mayúsculas, tracking +14 % */
+  .font-label {
+    @apply font-mono font-medium uppercase;
+    letter-spacing: 0.14em;
+  }
+
+  /* Sublíneas y frases cortas: Instrument Serif itálica */
+  .font-quote {
+    @apply font-serif italic font-normal;
+  }
+}
+
 @layer utilities {
   .text-balance {
     text-wrap: balance;

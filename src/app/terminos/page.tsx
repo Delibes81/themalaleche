@@ -5,7 +5,6 @@ import { ArrowLeft } from 'lucide-react';
 import Link from 'next/link';
 import Navbar from '../../components/Navbar';
 import Footer from '../../components/Footer';
-import WhatsAppButton from '../../components/WhatsAppButton';
 export default function Terms() {
     return (
         <motion.div
@@ -74,7 +73,6 @@ export default function Terms() {
             </main>
 
             <Footer />
-            <WhatsAppButton />
         </motion.div>
     );
 }

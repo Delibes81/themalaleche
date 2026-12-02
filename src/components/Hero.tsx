@@ -18,8 +18,8 @@ export default function Hero() {
             transition={{ duration: 1, delay: 0.4 }}
             className="inline-block"
           >
-            <span className="inline-block text-gray-600 text-[10px] sm:text-xs md:text-sm tracking-[0.15em] md:tracking-[0.3em] uppercase font-light border border-gray-300 px-3 py-2 md:px-4 rounded-full max-w-[90vw] break-words">
-              Código Crudo. No apto para intolerantes.
+            <span className="inline-block font-label text-gray-600 text-[10px] sm:text-xs md:text-sm border border-gray-300 px-3 py-2 md:px-4 rounded-full max-w-[90vw] break-words">
+              Sin pasteurizar · Diseño y desarrollo web en CDMX
             </span>
           </motion.div>
 
@@ -29,9 +29,9 @@ export default function Hero() {
             variants={{
               visible: { transition: { staggerChildren: 0.1, delayChildren: 0.6 } }
             }}
-            className="text-5xl md:text-7xl lg:text-8xl font-bold text-gray-900 leading-[0.9] tracking-tight mb-6"
+            className="font-display text-5xl md:text-7xl lg:text-8xl text-gray-900 mb-6"
           >
-            {"The Mala Leche: ".split(" ").map((word, i) => (
+            {"No somos".split(" ").map((word, i) => (
               <motion.span
                 key={`word-1-${i}`}
                 className="inline-block"
@@ -44,7 +44,7 @@ export default function Hero() {
               </motion.span>
             ))}
             <br />
-            {"Expertos en Desarrollo Web".split(" ").map((word, i) => (
+            {"para todos.".split(" ").map((word, i) => (
               <motion.span
                 key={`word-2-${i}`}
                 className="inline-block text-gray-400"
@@ -62,11 +62,11 @@ export default function Hero() {
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.8, delay: 0.8 }}
-            className="text-gray-600 text-lg md:text-2xl max-w-2xl mx-auto leading-relaxed font-light mb-10 text-balance"
+            className="font-quote text-gray-600 text-xl md:text-3xl max-w-2xl mx-auto leading-snug mb-10 text-balance"
           >
-            Hagamos la web que tu marca se merece.
+            Ideas crudas para marcas que no quieren caducar.
             <br className="hidden md:block" />
-            <span className="font-medium text-gray-900">Next.js, TypeScript y código crudo para operaciones serias.</span>
+            <span className="text-gray-900"> Diseño y código a medida, de cero.</span>
           </motion.p>
 
           <motion.div
@@ -79,7 +79,7 @@ export default function Hero() {
               href="#contacto"
               className="w-full md:w-auto group inline-flex items-center justify-center gap-3 bg-gray-900 text-white px-8 py-4 text-sm tracking-widest uppercase hover:bg-gray-800 transition-all duration-300"
             >
-              Dame la dura verdad
+              Pide tu Prueba de caducidad
               <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
             </MagneticButton>
           </motion.div>
